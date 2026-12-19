@@ -20,7 +20,7 @@ Run using
 
 ## Setup
 
-Requires [uv] (https://docs.astral.sh.uv/).
+Requires [uv] (https://docs.astral.sh./uv/).
 
 ```bash
 git clone https://github.com/madhavakp/Qiskit-Tutorial.git
